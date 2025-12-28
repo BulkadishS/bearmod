@@ -1,0 +1,20 @@
+{
+  "dudu_idle": {
+    "subtitle": "sounds.bearmod.dudu_idle",
+    "sounds": [
+      "bearmod:dudu_idle"
+    ]
+  },
+  "dudu_hurt": {
+    "subtitle": "sounds.bearmod.dudu_hurt",
+    "sounds": [
+      "bearmod:dudu_hurt"
+    ]
+  },
+  "dudu_death": {
+    "subtitle": "sounds.bearmod.dudu_death",
+    "sounds": [
+      "bearmod:dudu_death"
+    ]
+  }
+}
