@@ -16,5 +16,13 @@
     "sounds": [
       "bearmod:dudu_death"
     ]
+  },
+  "imba": {
+    "sounds": [
+      {
+        "name": "bearmod:imba",
+        "stream": true
+      }
+    ]
   }
 }

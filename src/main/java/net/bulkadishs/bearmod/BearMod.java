@@ -3,10 +3,14 @@ package net.bulkadishs.bearmod;
 import com.mojang.logging.LogUtils;
 import net.bulkadishs.bearmod.entity.ModEntities;
 import net.bulkadishs.bearmod.entity.client.DuduRenderer;
+import net.bulkadishs.bearmod.item.ModCreativeModTabs;
+import net.bulkadishs.bearmod.item.ModItems;
 import net.bulkadishs.bearmod.sound.BearSoundRegistry;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -29,10 +33,10 @@ public class BearMod
     public BearMod(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
-
+        ModCreativeModTabs.register(modEventBus);
         ModEntities.register(modEventBus);
-
-        BearSoundRegistry.BEAR_SOUND_REG.register(modEventBus);
+        BearSoundRegistry.register(modEventBus);
+        ModItems.register(modEventBus);
 
 
         modEventBus.addListener(this::commonSetup);
