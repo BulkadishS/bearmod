@@ -21,6 +21,7 @@ public class ModCreativeModTabs {
                         // FUTURE
                         // ADDING ITEMS IN CREATIVE MOD TAB
                         pOutput.accept(ModItems.DUDU_SPAWN_EGG.get());
+                        pOutput.accept(ModItems.BUBU_SPAWN_EGG.get());
                         pOutput.accept(ModItems.IMBA_MUSIC_DISC.get());
                     }))
                     .build());

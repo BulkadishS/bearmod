@@ -1,6 +1,8 @@
 {
   "item.bearmod.dudu_spawn_egg": "Dudu Spawn Egg",
   "entity.bearmod.dudu": "Dudu",
+  "item.bearmod.bubu_spawn_egg": "Bubu Spawn Egg",
+  "entity.bearmod.bubu": "Bubu",
   "creativetab.bearmod_tab": "Bubu Dudu",
   "item.bearmod.imba_music_disc": "imba",
   "item.bearmod.imba_music_disc.desc": "just listen"

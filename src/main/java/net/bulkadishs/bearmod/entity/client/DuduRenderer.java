@@ -8,9 +8,9 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 
-public class DuduRenderer extends MobRenderer<DuduEntity, DuduModel<DuduEntity>> {
+public class DuduRenderer extends MobRenderer<DuduEntity, BearModel<DuduEntity>> {
     public DuduRenderer(EntityRendererProvider.Context pContext) {
-        super(pContext, new DuduModel<>(pContext.bakeLayer(ModModelLayers.DUDU_LAYER)), 0.5f);
+        super(pContext, new BearModel<>(pContext.bakeLayer(ModModelLayers.DUDU_LAYER)), 0.5f);
     }
 
     @Override

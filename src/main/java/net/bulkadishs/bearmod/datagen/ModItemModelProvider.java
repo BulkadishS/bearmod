@@ -1,7 +1,6 @@
 package net.bulkadishs.bearmod.datagen;
 
 import net.bulkadishs.bearmod.BearMod;
-import net.bulkadishs.bearmod.entity.client.DuduModel;
 import net.bulkadishs.bearmod.item.ModItems;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
@@ -19,6 +18,7 @@ public class ModItemModelProvider extends ItemModelProvider {
     @Override
     protected void registerModels() {
          withExistingParent(ModItems.DUDU_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
+         withExistingParent(ModItems.BUBU_SPAWN_EGG.getId().getPath(), mcLoc("item/template_spawn_egg"));
          simpleItem(ModItems.IMBA_MUSIC_DISC);
     }
 

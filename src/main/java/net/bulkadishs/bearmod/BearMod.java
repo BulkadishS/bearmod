@@ -2,6 +2,7 @@ package net.bulkadishs.bearmod;
 
 import com.mojang.logging.LogUtils;
 import net.bulkadishs.bearmod.entity.ModEntities;
+import net.bulkadishs.bearmod.entity.client.BubuRenderer;
 import net.bulkadishs.bearmod.entity.client.DuduRenderer;
 import net.bulkadishs.bearmod.item.ModCreativeModTabs;
 import net.bulkadishs.bearmod.item.ModItems;
@@ -65,6 +66,7 @@ public class BearMod
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
             EntityRenderers.register(ModEntities.DUDU.get(), DuduRenderer::new);
+            EntityRenderers.register(ModEntities.BUBU.get(), BubuRenderer::new);
         }
     }
 }

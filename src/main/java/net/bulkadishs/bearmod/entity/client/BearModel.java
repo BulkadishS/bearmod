@@ -8,8 +8,8 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.world.entity.Entity;
 
-public class DuduModel<T extends Entity> extends EntityModel<T> {
-	private final ModelPart dudu;
+public class BearModel<T extends Entity> extends EntityModel<T> {
+	private final ModelPart bear;
 	private final ModelPart body;
 	private final ModelPart torso;
 	private final ModelPart middle;
@@ -30,9 +30,9 @@ public class DuduModel<T extends Entity> extends EntityModel<T> {
 	private final ModelPart left_leg;
 	private final ModelPart right_leg;
 
-	public DuduModel(ModelPart root) {
-		this.dudu = root.getChild("dudu");
-		this.body = this.dudu.getChild("body");
+	public BearModel(ModelPart root) {
+		this.bear = root.getChild("bear");
+		this.body = this.bear.getChild("body");
 		this.torso = this.body.getChild("torso");
 		this.middle = this.torso.getChild("middle");
 		this.arms = this.middle.getChild("arms");
@@ -57,9 +57,9 @@ public class DuduModel<T extends Entity> extends EntityModel<T> {
 		MeshDefinition meshdefinition = new MeshDefinition();
 		PartDefinition partdefinition = meshdefinition.getRoot();
 
-		PartDefinition dudu = partdefinition.addOrReplaceChild("dudu", CubeListBuilder.create(), PartPose.offset(0.0F, 21.0F, 0.0F));
+		PartDefinition bear = partdefinition.addOrReplaceChild("bear", CubeListBuilder.create(), PartPose.offset(0.0F, 21.0F, 0.0F));
 
-		PartDefinition body = dudu.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.offset(0.0F, 0.0F, 0.0F));
+		PartDefinition body = bear.addOrReplaceChild("body", CubeListBuilder.create(), PartPose.offset(0.0F, 0.0F, 0.0F));
 
 		PartDefinition torso = body.addOrReplaceChild("torso", CubeListBuilder.create(), PartPose.offset(0.0F, 0.0F, 0.0F));
 
@@ -118,6 +118,6 @@ public class DuduModel<T extends Entity> extends EntityModel<T> {
 
 	@Override
 	public void renderToBuffer(PoseStack poseStack, VertexConsumer vertexConsumer, int packedLight, int packedOverlay, float red, float green, float blue, float alpha) {
-		dudu.render(poseStack, vertexConsumer, packedLight, packedOverlay, red, green, blue, alpha);
+		bear.render(poseStack, vertexConsumer, packedLight, packedOverlay, red, green, blue, alpha);
 	}
 }
