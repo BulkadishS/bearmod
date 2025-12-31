@@ -3,7 +3,7 @@
 [Releases](https://github.com/BulkadishS/bearmod/releases)
 
 2 Cute bears in your Minecraft world
-Beautiful music disc, trust me, just listen
+and Beautiful music disc, trust me, just listen
 
 Required:
 - Forge(❗MINIMUM VERSION 47.4.13 REQUIRED❗)
